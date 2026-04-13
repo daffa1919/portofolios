@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>About</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-anim text-white relative overflow-hidden">
+
+<nav class="flex justify-between items-center p-5 bg-black/30 backdrop-blur fixed w-full z-50">
+  <h1 class="text-xl font-bold tracking-wide">MyPortfolio</h1>
+  <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+
+  <ul id="menu" class="hidden md:flex gap-8 text-lg">
+    <li><a href="index.html" class="hover:text-blue-300">Home</a></li>
+    <li><a href="about.html" class="text-blue-300">About</a></li>
+    <li><a href="projects.html" class="hover:text-blue-300">Projects</a></li>
+    <li><a href="skills.html" class="hover:text-blue-300">Skills</a></li>
+    <li><a href="contact.html" class="hover:text-blue-300">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="min-h-screen flex items-center justify-center px-6 pt-28">
+
+  <div class="grid md:grid-cols-2 gap-10 max-w-5xl w-full items-center">
+
+    <div class="flex justify-center relative">
+      <div class="absolute w-40 h-40 bg-blue-400 opacity-30 blur-3xl rounded-full"></div>
+      
+      <img src="https://github.com/chitaramadani7-netizen/poto-/blob/main/lek.jpeg?raw=true"
+        class="w-64 h-64 rounded-3xl object-cover shadow-2xl border-4 border-white/20 hover:scale-105 transition duration-500">
+    </div>
+
+    
+    <div class="bg-white/10 backdrop-blur-xl p-8 rounded-3xl shadow-2xl">
+
+      <h1 class="text-4xl font-extrabold">
+        tentang <span class="text-blue-300">saya</span>
+      </h1>
+
+      <p class="mt-4 text-blue-100 leading-relaxed">
+        Saya merupakan <span class="text-white font-semibold">pribadi</span> 
+        yang memiliki rasa ingin tahu tinggi terhadap hal-hal baru dan konsisten dalam belajar serta mengembangkan kemampuan diri
+      </p>
+
+      
+      <div class="mt-6 space-y-4">
+
+        <div class="bg-white/5 p-4 rounded-xl hover:bg-white/10 transition">
+          📍 <span class="font-semibold text-white">Alamat:</span>bataranila,lampung
+        </div>
+
+        <div class="bg-white/5 p-4 rounded-xl hover:bg-white/10 transition">
+          🎯 <span class="font-semibold text-white">Goals:</span> ingin menjadi pengusaha, &umrohin orang  tua
+        </div>
+
+        <div class="bg-white/5 p-4 rounded-xl hover:bg-white/10 transition">
+          🔧 <span class="font-semibold text-white">Hobi:</span> Kicau mania & otomotif
+        </div>
+
+      </div>
+
+      <div class="mt-8">
+        <a href="contact.html"
+          class="inline-block bg-blue-500 hover:bg-blue-600 px-6 py-3 rounded-xl shadow-lg transition duration-300 hover:scale-105">
+          kontak saya
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<div class="absolute top-0 left-0 w-72 h-72 bg-blue-400 opacity-20 blur-3xl rounded-full"></div>
+<div class="absolute bottom-0 right-0 w-72 h-72 bg-white opacity-10 blur-3xl rounded-full"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
